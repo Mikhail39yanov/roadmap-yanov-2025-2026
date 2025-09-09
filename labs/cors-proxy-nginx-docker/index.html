@@ -1,0 +1,16 @@
+<!doctype html>
+<html><meta charset="utf-8"/><body>
+<h1>CORS Demo</h1>
+<script>
+async function go(){
+  const log = (...a)=>console.log(...a);
+  try {
+    await fetch('http://localhost:8080/hn/v0/item/1.json?print=pretty').then(r=>r.json()).then(d=>log('HN OK?', d));
+  } catch(e){ log('HN blocked as expected', e); }
+  try {
+    await fetch('http://localhost:8080/trck/api/users').then(r=>log('TRCK status', r.status));
+  } catch(e){ log('TRCK error', e); }
+}
+go();
+</script>
+</body></html>
