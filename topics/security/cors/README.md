@@ -5,9 +5,9 @@
 ---
 title: CORS — simple/complex requests, preflight
 area: security
-status: in-progress
+status: done
 estimate: 8h
-spent: 1h
+spent: 3h
 links:
 
 - <https://learn.javascript.ru/fetch-crossorigin>
@@ -15,10 +15,10 @@ links:
 
 criteria:
 
-- [ ] Понимание XSS vs CORS проблематики
-- [ ] Simple vs Complex requests
-- [ ] Preflight: когда отправляется, когда нет
-- [ ] Практика: nginx/docker стенд (см. labs/cors-proxy-nginx-docker)
+- [x] Понимание XSS vs CORS проблематики
+- [x] Simple vs Complex requests
+- [x] Preflight: когда отправляется, когда нет
+- [x] Практика: nginx/docker стенд (см. labs/cors-proxy-nginx-docker)
 
 ---
 
@@ -75,10 +75,10 @@ criteria:
 ## ✅ Acceptance Criteria
 
 - [x] Конспект по CORS создан и изучен
-- [ ] Понимание XSS vs CORS проблематики
-- [ ] Simple vs Complex requests — знаю критерии
-- [ ] Preflight: когда отправляется, когда нет — могу объяснить
-- [ ] Практика: nginx/docker стенд работает и протестирован
+- [x] Понимание XSS vs CORS проблематики
+- [x] Simple vs Complex requests — знаю критерии
+- [x] Preflight: когда отправляется, когда нет — могу объяснить
+- [x] Практика: nginx/docker стенд работает и протестирован
 
 ## 📝 Заметки
 
@@ -89,3 +89,4 @@ criteria:
 ## ⏳ Тайм‑лог
 
 - 2025-01-XX → 1h: Изучение материалов, создание конспекта
+- 2025-01-XX → 2h: Настройка nginx/docker лабораторки, тестирование CORS
