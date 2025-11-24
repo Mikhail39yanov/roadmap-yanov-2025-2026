@@ -9,7 +9,7 @@ criteria:
   - [x] Первый к HackerNews — БЛОКИРУЕТСЯ CORS (нет заголовков)
   - [x] Второй к /api/users — РАЗРЕШЁН политиками CORS
   - [x] Отдельный контейнер с index.html отправляет запросы
-  - [x] Всё поднимается docker-compose up
+- [x] Всё поднимается `docker compose up`
   - [x] Протестированы simple и complex запросы (preflight)
 ---
 
@@ -37,21 +37,21 @@ criteria:
 ## 🚀 Запуск
 
 ```bash
-# Поднять контейнеры
-docker-compose up -d
+# Поднять контейнеры с фиксированным именем проекта
+docker compose --project-name cors-proxy-nginx-docker up -d
 
 # После изменения nginx.conf - перезапустить gateway
-docker-compose restart gateway
+docker compose --project-name cors-proxy-nginx-docker restart gateway
 
 # Или пересобрать всё заново
-docker-compose down
-docker-compose up -d
+docker compose --project-name cors-proxy-nginx-docker down
+docker compose --project-name cors-proxy-nginx-docker up -d --build
 
 # Проверить логи
-docker-compose logs -f gateway
+docker compose --project-name cors-proxy-nginx-docker logs -f gateway
 
 # Остановить
-docker-compose down
+docker compose --project-name cors-proxy-nginx-docker down
 ```
 
 ## 🧪 Тесты

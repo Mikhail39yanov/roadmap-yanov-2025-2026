@@ -58,7 +58,7 @@ criteria:
 
 **Задачи:**
 
-1. Поднять docker-compose с frontend (index.html) и gateway (nginx)
+1. Поднять `docker compose` сервисы с frontend (index.html) и gateway (nginx)
 2. Настроить nginx с разными CORS-политиками для двух location:
    - `/api/hackernews` → блокируется (нет CORS заголовков)
    - `/api/users` → разрешено (есть CORS заголовки)
